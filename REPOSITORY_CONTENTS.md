@@ -1,8 +1,22 @@
 # Repository contents manifest
 
-| Area | Contents | Source data included? |
+This public repository contains the reproducible code and notebook workflows only.
+
+| Area | Included content | Source PDFs or extracted corpus? |
 |---|---|---:|
-| MedPDF-Erklart | Python source, tests, app, Colab notebooks, docs | No |
-| GERMAN-HEALTH-PREPROCESSING | Colab preprocessing notebook and docs | No |
-| MedPDF-Erklart-Training | QLoRA notebook, templates, docs | No PDFs or real training records |
-| releases | Downloadable source bundles | No PDFs or private corpus |
+| Root | README, Git ignore rules, data-rights policy, CI workflow | No |
+| `MedPDF-Erklart/` | Python modules, CLI scripts, Streamlit app, tests, technical Markdown docs, Colab audit and quickstart notebooks | No |
+| `GERMAN-HEALTH-PREPROCESSING/` | Colab preprocessing and rights-review notebooks, data dictionary, release checklist, rights template | No |
+| `MedPDF-Erklart-Training/` | QLoRA Colab notebook, SFT schema/template, training instructions | No |
+
+## Deliberately excluded
+
+- Original healthcare PDF books
+- Extracted document text, page JSONL and chunk JSONL
+- Images/tables extracted from source books
+- Embeddings and vector indexes
+- Rights-uncleared Hugging Face release files
+- Patient data, API tokens, secrets and Drive credentials
+- Fine-tuned checkpoints and adapters
+
+See `DATA_AND_RIGHTS_POLICY.md` for the release conditions.
