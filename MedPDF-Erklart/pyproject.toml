@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medpdf-erklart"
+version = "0.1.0"
+description = "Evidence-grounded German healthcare PDF explanation research starter"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3",
+  "pymupdf>=1.24,<2",
+  "sentence-transformers>=3.0,<6",
+  "rank-bm25>=0.2.2,<1",
+  "python-dotenv>=1.0,<2",
+  "requests>=2.31,<3",
+  "tqdm>=4.66,<5",
+  "pandas>=2.0,<3",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.36,<2"]
+ocr = ["pytesseract>=0.3.10,<1", "Pillow>=10,<13"]
+hf = ["transformers>=4.45,<6", "accelerate>=0.34,<2"]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
