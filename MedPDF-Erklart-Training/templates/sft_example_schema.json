@@ -1,0 +1,23 @@
+{
+  "description": "One reviewed SFT example per JSONL line. This example is deliberately a draft and must not be trained.",
+  "example": {
+    "example_id": "REPLACE_WITH_UNIQUE_ID",
+    "question": "REPLACE: a clear question in German",
+    "context": "REPLACE: a short rights-cleared evidence excerpt",
+    "answer": "REPLACE: a medically reviewed, evidence-grounded explanation in German",
+    "source": {
+      "document_id": "REPLACE_WITH_STABLE_DOCUMENT_ID",
+      "file_name": "authorized_source.pdf",
+      "pages": [1],
+      "rights_status": "cleared",
+      "model_training_allowed": false,
+      "rights_evidence": "REPLACE_WITH_LICENSE_OR_PERMISSION_REFERENCE"
+    },
+    "review": {
+      "review_status": "draft",
+      "clinician_reviewed": false,
+      "reviewer_role": "",
+      "deidentified": false
+    }
+  }
+}
