@@ -1,0 +1,54 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+*secret*
+
+# Private source data and derived corpus
+data/
+dataset/
+datasets/
+private_data/
+private/
+raw_pdfs/
+*.pdf
+*.PDF
+pages.jsonl
+chunks.jsonl
+documents.jsonl
+extracted_text/
+by_pathology/
+rights_manifest.csv
+inventory.csv
+drive_pdf_inventory.csv
+
+# Retrieval artifacts and model outputs
+artifacts/
+indexes/
+index/
+embeddings/
+*.npy
+*.faiss
+*.bin
+*.safetensors
+checkpoints/
+adapter/
+training/output/
+runs/
+wandb/
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
